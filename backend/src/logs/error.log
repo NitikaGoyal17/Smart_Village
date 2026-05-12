@@ -1,0 +1,84 @@
+[2026-04-09 03:30:07] ERROR: [POST] /api/auth/login — secretOrPrivateKey must have a value
+Error: secretOrPrivateKey must have a value
+    at module.exports [as sign] (C:\Users\LOQ\Music\smart-village-fixed\backend\node_modules\jsonwebtoken\sign.js:111:20)
+    at signToken (C:\Users\LOQ\Music\smart-village-fixed\backend\src\controllers\authController.js:10:7)
+    at exports.login (C:\Users\LOQ\Music\smart-village-fixed\backend\src\controllers\authController.js:65:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[2026-04-09 03:31:12] ERROR: [POST] /api/auth/login — secretOrPrivateKey must have a value
+Error: secretOrPrivateKey must have a value
+    at module.exports [as sign] (C:\Users\LOQ\Music\smart-village-fixed\backend\node_modules\jsonwebtoken\sign.js:111:20)
+    at signToken (C:\Users\LOQ\Music\smart-village-fixed\backend\src\controllers\authController.js:10:7)
+    at exports.login (C:\Users\LOQ\Music\smart-village-fixed\backend\src\controllers\authController.js:65:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[2026-04-09 03:32:16] ERROR: Unhandled Promise Rejection:
+[2026-04-09 03:40:07] ERROR: Unhandled Promise Rejection:
+[2026-04-09 03:59:03] ERROR: Unhandled Promise Rejection:
+[2026-04-09 04:02:21] ERROR: Unhandled Promise Rejection:
+[2026-04-09 04:16:08] ERROR: Unhandled Promise Rejection:
+[2026-04-09 04:31:12] ERROR: Unhandled Promise Rejection:
+[2026-04-10 13:38:40] ERROR: Auth middleware error: getaddrinfo ENOTFOUND ac-iqxr3sv-shard-00-01.5snbd3w.mongodb.net
+MongoServerSelectionError: getaddrinfo ENOTFOUND ac-iqxr3sv-shard-00-01.5snbd3w.mongodb.net
+    at Topology.selectServer (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\sdam\topology.js:327:38)
+    at async tryOperation (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\operations\execute_operation.js:148:18)
+    at async executeOperation (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\operations\execute_operation.js:78:16)
+    at async FindCursor._initialize (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:632:27)
+    at async FindCursor.fetchBatch (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:666:13)
+    at async FindCursor.next (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:342:17)
+    at async Collection.findOne (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongodb\lib\collection.js:313:24)
+    at async model.Query._findOne (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongoose\lib\query.js:2710:15)
+    at async model.Query.exec (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\mongoose\lib\query.js:4627:63)
+[2026-04-10 18:44:51] ERROR: [OPTIONS] /api/auth/login — CORS blocked: http://localhost:3001
+Error: CORS blocked: http://localhost:3001
+    at origin (C:\Users\singh\Music\smart-village-fixed\backend\src\server.js:58:16)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handle [as handle_request] (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:280:10)
+    at internalNext (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\helmet\index.cjs:537:6)
+[2026-04-10 18:44:54] ERROR: [OPTIONS] /api/auth/login — CORS blocked: http://localhost:3001
+Error: CORS blocked: http://localhost:3001
+    at origin (C:\Users\singh\Music\smart-village-fixed\backend\src\server.js:58:16)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handle [as handle_request] (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:280:10)
+    at internalNext (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\helmet\index.cjs:537:6)
+[2026-04-10 18:45:07] ERROR: [OPTIONS] /api/auth/login — CORS blocked: http://localhost:3001
+Error: CORS blocked: http://localhost:3001
+    at origin (C:\Users\singh\Music\smart-village-fixed\backend\src\server.js:58:16)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handle [as handle_request] (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:280:10)
+    at internalNext (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\helmet\index.cjs:537:6)
+[2026-04-10 18:45:28] ERROR: [OPTIONS] /api/auth/login — CORS blocked: http://localhost:3001
+Error: CORS blocked: http://localhost:3001
+    at origin (C:\Users\singh\Music\smart-village-fixed\backend\src\server.js:58:16)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handle [as handle_request] (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\express\lib\router\index.js:280:10)
+    at internalNext (C:\Users\singh\Music\smart-village-fixed\backend\node_modules\helmet\index.cjs:537:6)
+[2026-05-07 23:45:45] ERROR: ❌ MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+[2026-05-11 22:26:06] ERROR: ❌ MongoDB connection error: bad auth : authentication failed
+[2026-05-11 22:27:08] ERROR: ❌ MongoDB connection error: bad auth : authentication failed
+[2026-05-11 22:41:15] ERROR: ❌ MongoDB connection error: bad auth : authentication failed
+[2026-05-12 11:33:13] ERROR: ❌ MongoDB connection error: bad auth : authentication failed
+[2026-05-12 11:33:18] ERROR: ❌ MongoDB connection error: bad auth : authentication failed

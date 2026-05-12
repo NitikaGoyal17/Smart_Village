@@ -1,0 +1,20 @@
+[2026-03-28 17:00:03] ERROR: [POST] /api/auth/login — secretOrPrivateKey must have a value
+Error: secretOrPrivateKey must have a value
+    at module.exports [as sign] (D:\smart-village-fixed\backend\node_modules\jsonwebtoken\sign.js:111:20)
+    at signToken (D:\smart-village-fixed\backend\src\controllers\authController.js:10:7)
+    at exports.login (D:\smart-village-fixed\backend\src\controllers\authController.js:65:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[2026-03-28 17:00:20] ERROR: [POST] /api/auth/login — secretOrPrivateKey must have a value
+Error: secretOrPrivateKey must have a value
+    at module.exports [as sign] (D:\smart-village-fixed\backend\node_modules\jsonwebtoken\sign.js:111:20)
+    at signToken (D:\smart-village-fixed\backend\src\controllers\authController.js:10:7)
+    at exports.login (D:\smart-village-fixed\backend\src\controllers\authController.js:65:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[2026-04-09 00:28:35] ERROR: Unhandled Promise Rejection:
+[2026-04-09 02:01:51] ERROR: Unhandled Promise Rejection:
+[2026-04-09 03:05:04] ERROR: ❌ MongoDB connection error: bad auth : authentication failed
+[2026-04-09 03:20:05] ERROR: Unhandled Promise Rejection:
+[2026-04-09 03:21:04] ERROR: Unhandled Promise Rejection:
+[2026-04-09 03:21:56] ERROR: Unhandled Promise Rejection:
+[2026-04-09 03:33:55] ERROR: Unhandled Promise Rejection:
+[2026-04-09 03:50:20] ERROR: Unhandled Promise Rejection:
